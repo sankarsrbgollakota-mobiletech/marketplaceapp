@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">ecomerceapp</string>
+    <!-- Screen titles -->
+    <string name="screen_listings_title">Marketplace</string>
+    <string name="screen_favorites_title">Favorites</string>
+    <string name="screen_create_title">New Listing</string>
+    <string name="screen_edit_title">Edit Listing</string>
+    <!-- Form labels -->
+    <string name="label_title">Title</string>
+    <string name="label_description">Description</string>
+    <string name="label_price">Price (₹)</string>
+    <string name="label_category">Category</string>
+    <string name="label_your_name">Your name</string>
+    <string name="label_location">Location</string>
+    <string name="label_seller">Seller</string>
+    <string name="label_listed">Listed</string>
+    <!-- Buttons -->
+    <string name="btn_post_listing">Post Listing</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="btn_cancel">Cancel</string>
+    <!-- Messages -->
+    <string name="msg_no_listings">No listings yet</string>
+    <string name="msg_no_favorites">No favorites yet</string>
+    <string name="msg_listing_not_found">Listing not found</string>
+    <string name="msg_invalid_number">Enter a valid number</string>
+    <string name="msg_offline_banner">You\'re offline — changes will sync when back online</string>
+    <string name="msg_processing_image">Processing image…</string>
+    <string name="msg_tap_add_photo">Tap to add a photo</string>
+    <!-- Dialog titles -->
+    <string name="title_add_photo">Add photo</string>
+    <string name="title_change_photo">Change photo</string>
+    <!-- Actions -->
+    <string name="action_take_photo">Take photo</string>
+    <string name="action_choose_gallery">Choose from gallery</string>
+    <!-- Content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_favorites">Favorites</string>
+    <string name="cd_create_listing">Create listing</string>
+    <string name="cd_edit_listing">Edit listing</string>
+    <string name="cd_toggle_favorite">Toggle favorite</string>
+    <string name="cd_selected_image">Selected image</string>
+    <string name="cd_listing_image">Listing image</string>
+    <string name="cd_remove_image">Remove image</string>
+    <string name="cd_change_image">Change image</string>
+    <string name="cd_pending_sync">Pending sync</string>
+    <string name="cd_image_uploading">Image uploading</string>
+    <string name="cd_sync_pending">%1$d changes pending sync</string>
+    <!-- Non-translatable formats -->
+    <string name="format_price" translatable="false">₹%1$.2f</string>
+    <string name="format_date" translatable="false">dd MMM yyyy</string>
+</resources>

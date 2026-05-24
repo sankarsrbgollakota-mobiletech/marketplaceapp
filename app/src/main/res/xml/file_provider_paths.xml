@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Camera temp files (before copy to permanent storage) -->
+    <cache-path name="camera_temp" path="images/" />
+    <!-- Permanent image storage -->
+    <files-path name="listing_images" path="images/" />
+    <!-- Thumbnails -->
+    <files-path name="thumbnails" path="thumbnails/" />
+</paths>

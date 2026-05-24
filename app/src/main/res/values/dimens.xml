@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_s">8dp</dimen>
+    <dimen name="spacing_m">12dp</dimen>
+    <dimen name="spacing_l">16dp</dimen>
+    <dimen name="spacing_card_items">6dp</dimen>
+    <dimen name="spacing_detail_row">10dp</dimen>
+    <!-- Icon / element sizes -->
+    <dimen name="icon_xs">14dp</dimen>
+    <dimen name="icon_s">16dp</dimen>
+    <dimen name="icon_m">18dp</dimen>
+    <dimen name="icon_l">20dp</dimen>
+    <dimen name="icon_xl">32dp</dimen>
+    <dimen name="icon_xxl">36dp</dimen>
+    <dimen name="icon_hero">64dp</dimen>
+    <!-- Component sizes -->
+    <dimen name="progress_size_small">20dp</dimen>
+    <dimen name="listing_card_image">100dp</dimen>
+    <dimen name="listing_card_chip_height">24dp</dimen>
+    <dimen name="image_picker_height">180dp</dimen>
+    <dimen name="detail_image_height">280dp</dimen>
+    <dimen name="detail_placeholder_height">200dp</dimen>
+    <!-- Shape -->
+    <dimen name="corner_radius_m">12dp</dimen>
+    <!-- Strokes -->
+    <dimen name="border_width">1dp</dimen>
+    <dimen name="stroke_width">2dp</dimen>
+</resources>
